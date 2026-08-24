@@ -56,12 +56,10 @@ Pulsars are rapidly rotating neutron stars that emit beams of radio waves. Detec
 
 ---
 
-## 📊 Results
-
-| Model | Accuracy | Precision | Recall | F1‑Score | ROC‑AUC |
+## 📊 Results Model | Accuracy | Precision | Recall | F1‑Score | ROC‑AUC |
 |-------|----------|-----------|--------|----------|---------|
-| Logistic Regression | **97.96%** | **94.43%** | **82.62%** | **88.13%** | **97.10%** |
-| Random Forest | *To be updated* | *To be updated* | *To be updated* | *To be updated* | *To be updated* |
+| Logistic Regression | 97.96% | 94.43% | 82.62% | 88.13% | 97.10% |
+| Random Forest | 97.79% | 87.61% | 88.41% | 88.01% | 97.58% |
 
 > **Note:** Recall is the most critical metric here — in astronomy, missing a real pulsar is far worse than flagging some noise.
 
