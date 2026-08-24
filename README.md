@@ -66,7 +66,10 @@ Pulsars are rapidly rotating neutron stars that emit beams of radio waves. Detec
 > **Note:** Recall is the most critical metric here — in astronomy, missing a real pulsar is far worse than flagging some noise.
 
 **Key Findings:**
+- **Random Forest achieves higher recall (88.41%)** than Logistic Regression (82.62%), making it better at catching real pulsars.
+- **Logistic Regression has higher precision (94.43%)** – meaning fewer false alarms, but at the cost of missing more real pulsars.
 - **Kurtosis_IP** and **Skewness_IP** are the most important features – pulsars produce sharp, asymmetric signals.
-- Class imbalance (only 9.2% pulsars) is the main challenge.
-- The model achieves ~83% recall, catching about 4 out of 5 real pulsars.
+- **Class imbalance** (only 9.2% pulsars) is the main challenge.
+
+ 
 
